@@ -19,15 +19,15 @@
 
 <br/>
 
-<a href="https://share.google/IG3aREOd40JkV2Aae">
+<a href="https://share.google/bqmK5qWGlUClJBSOl">
   <img src="https://img.shields.io/badge/🚀_TRY_ONLINE-5F0F40?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=460B30" alt="Try Online" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/IG3aREOd40JkV2Aae">
+<a href="https://share.google/bqmK5qWGlUClJBSOl">
   <img src="https://img.shields.io/badge/📥_GET_CODE-9A031E?style=for-the-badge&logo=github&logoColor=white&labelColor=720217" alt="Get Code" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/IG3aREOd40JkV2Aae">
+<a href="https://share.google/bqmK5qWGlUClJBSOl">
   <img src="https://img.shields.io/badge/📚_DOCS-FB8B24?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=C96F1A" alt="Docs" height="45"/>
 </a>
 
@@ -156,13 +156,13 @@ Found a scheme that needs better handling? Want to add color support?
 
 <div align="center">
 
-<a href="https://share.google/IG3aREOd40JkV2Aae">
+<a href="https://share.google/bqmK5qWGlUClJBSOl">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/IG3aREOd40JkV2Aae">
+<a href="https://share.google/bqmK5qWGlUClJBSOl">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-5F0F40?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/IG3aREOd40JkV2Aae">
+<a href="https://share.google/bqmK5qWGlUClJBSOl">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-FB8B24?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
 
